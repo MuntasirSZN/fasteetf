@@ -93,7 +93,7 @@ allow = [
   "Apache-2.0",
   "Unicode-3.0",
   "Zlib",
-  "LGPL-3.0-or-later"
+  "LGPL-3.0-or-later",
   # "Apache-2.0 WITH LLVM-exception",
 ]
 # The confidence threshold for detecting a license from license text.

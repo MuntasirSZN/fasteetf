@@ -22,26 +22,26 @@ A extremely fast, Rust-based, [`no_std`](https://docs.rust-embedded.org/book/int
 
 ### Feature Matrix
 
-| Feature | What it adds | Pulls in |
-|---------|-------------|----------|
-| [`std`](https://docs.rs/crate/fasteetf/latest/features#std) | [`std::error::Error`](https://doc.rust-lang.org/std/error/trait.Error.html) impls on errors | [`thiserror/std`](https://docs.rs/crate/thiserror/latest/features#std), [`alloc`](https://doc.rust-lang.org/alloc/) |
-| [`alloc`](https://docs.rs/crate/fasteetf/latest/features#alloc) | Owned types ([`OwnedTerm`](https://docs.rs/fasteetf/latest/fasteetf/enum.OwnedTerm.html), …) and [`encode_to_vec`](https://docs.rs/fasteetf/latest/fasteetf/fn.encode_to_vec.html) | — |
-| [`compression`](https://docs.rs/crate/fasteetf/latest/features#compression) | COMPRESSED-tag decode + [`encode_to_compressed`](https://docs.rs/fasteetf/latest/fasteetf/fn.encode_to_compressed.html) | — |
-| [`serde`](https://docs.rs/crate/fasteetf/latest/features#serde) | [`Serialize`](https://docs.rs/serde/latest/serde/derive.Serialize.html)/[`Deserialize`](https://docs.rs/serde/latest/serde/derive.Deserialize.html) for [`Term`](https://docs.rs/fasteetf/latest/fasteetf/enum.Term.html) and [`OwnedTerm`](https://docs.rs/fasteetf/latest/fasteetf/enum.OwnedTerm.html) | [`serde_core`](https://docs.rs/serde_core) + [`alloc`](https://doc.rust-lang.org/alloc/) |
-| [`zlib-rs`](https://docs.rs/crate/fasteetf/latest/features#zlib-rs) | Built-in zlib backend (pure-Rust, [`zlib-rs`](https://docs.rs/zlib-rs)) | [`zlib-rs`](https://docs.rs/zlib-rs) |
-| [`miniz_oxide`](https://docs.rs/crate/fasteetf/latest/features#miniz_oxide) | Built-in zlib backend (pure-Rust, [`miniz_oxide`](https://docs.rs/miniz_oxide)) | [`miniz_oxide`](https://docs.rs/miniz_oxide) |
-| [`zlib`](https://docs.rs/crate/fasteetf/latest/features#zlib) | System zlib via [`libz-sys`](https://docs.rs/libz-sys) | [`libz-sys`](https://docs.rs/libz-sys) |
-| [`zlib-default`](https://docs.rs/crate/fasteetf/latest/features#zlib-default) | System zlib via [`libz-sys`](https://docs.rs/libz-sys) with defaults | [`libz-sys`](https://docs.rs/libz-sys) |
-| [`zlib-ng-compat`](https://docs.rs/crate/fasteetf/latest/features#zlib-ng-compat) | zlib-ng in compat mode via [`libz-sys`](https://docs.rs/libz-sys) | [`libz-sys`](https://docs.rs/libz-sys) |
-| [`zlib-ng`](https://docs.rs/crate/fasteetf/latest/features#zlib-ng) | Native zlib-ng via [`libz-ng-sys`](https://docs.rs/libz-ng-sys) | [`libz-ng-sys`](https://docs.rs/libz-ng-sys) |
-| [`cloudflare-zlib`](https://docs.rs/crate/fasteetf/latest/features#cloudflare-zlib) | Cloudflare's zlib via [`cloudflare-zlib-sys`](https://docs.rs/cloudflare-zlib-sys) | [`cloudflare-zlib-sys`](https://docs.rs/cloudflare-zlib-sys) |
+| Feature                                                                             | What it adds                                                                                                                                                                                                                                                                                              | Pulls in                                                                                                            |
+| ----------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| [`std`](https://docs.rs/crate/fasteetf/latest/features#std)                         | [`std::error::Error`](https://doc.rust-lang.org/std/error/trait.Error.html) impls on errors                                                                                                                                                                                                               | [`thiserror/std`](https://docs.rs/crate/thiserror/latest/features#std), [`alloc`](https://doc.rust-lang.org/alloc/) |
+| [`alloc`](https://docs.rs/crate/fasteetf/latest/features#alloc)                     | Owned types ([`OwnedTerm`](https://docs.rs/fasteetf/latest/fasteetf/enum.OwnedTerm.html), …) and [`encode_to_vec`](https://docs.rs/fasteetf/latest/fasteetf/fn.encode_to_vec.html)                                                                                                                        | —                                                                                                                   |
+| [`compression`](https://docs.rs/crate/fasteetf/latest/features#compression)         | COMPRESSED-tag decode + [`encode_to_compressed`](https://docs.rs/fasteetf/latest/fasteetf/fn.encode_to_compressed.html)                                                                                                                                                                                   | —                                                                                                                   |
+| [`serde`](https://docs.rs/crate/fasteetf/latest/features#serde)                     | [`Serialize`](https://docs.rs/serde/latest/serde/derive.Serialize.html)/[`Deserialize`](https://docs.rs/serde/latest/serde/derive.Deserialize.html) for [`Term`](https://docs.rs/fasteetf/latest/fasteetf/enum.Term.html) and [`OwnedTerm`](https://docs.rs/fasteetf/latest/fasteetf/enum.OwnedTerm.html) | [`serde_core`](https://docs.rs/serde_core) + [`alloc`](https://doc.rust-lang.org/alloc/)                            |
+| [`zlib-rs`](https://docs.rs/crate/fasteetf/latest/features#zlib-rs)                 | Built-in zlib backend (pure-Rust, [`zlib-rs`](https://docs.rs/zlib-rs))                                                                                                                                                                                                                                   | [`zlib-rs`](https://docs.rs/zlib-rs)                                                                                |
+| [`miniz_oxide`](https://docs.rs/crate/fasteetf/latest/features#miniz_oxide)         | Built-in zlib backend (pure-Rust, [`miniz_oxide`](https://docs.rs/miniz_oxide))                                                                                                                                                                                                                           | [`miniz_oxide`](https://docs.rs/miniz_oxide)                                                                        |
+| [`zlib`](https://docs.rs/crate/fasteetf/latest/features#zlib)                       | System zlib via [`libz-sys`](https://docs.rs/libz-sys)                                                                                                                                                                                                                                                    | [`libz-sys`](https://docs.rs/libz-sys)                                                                              |
+| [`zlib-default`](https://docs.rs/crate/fasteetf/latest/features#zlib-default)       | System zlib via [`libz-sys`](https://docs.rs/libz-sys) with defaults                                                                                                                                                                                                                                      | [`libz-sys`](https://docs.rs/libz-sys)                                                                              |
+| [`zlib-ng-compat`](https://docs.rs/crate/fasteetf/latest/features#zlib-ng-compat)   | zlib-ng in compat mode via [`libz-sys`](https://docs.rs/libz-sys)                                                                                                                                                                                                                                         | [`libz-sys`](https://docs.rs/libz-sys)                                                                              |
+| [`zlib-ng`](https://docs.rs/crate/fasteetf/latest/features#zlib-ng)                 | Native zlib-ng via [`libz-ng-sys`](https://docs.rs/libz-ng-sys)                                                                                                                                                                                                                                           | [`libz-ng-sys`](https://docs.rs/libz-ng-sys)                                                                        |
+| [`cloudflare-zlib`](https://docs.rs/crate/fasteetf/latest/features#cloudflare-zlib) | Cloudflare's zlib via [`cloudflare-zlib-sys`](https://docs.rs/cloudflare-zlib-sys)                                                                                                                                                                                                                        | [`cloudflare-zlib-sys`](https://docs.rs/cloudflare-zlib-sys)                                                        |
 
 ### Default Features
 
 By default, `fasteetf` enables [`std`](https://docs.rs/crate/fasteetf/latest/features#std), [`compression`](https://docs.rs/crate/fasteetf/latest/features#compression), and [`zlib-rs`](https://docs.rs/crate/fasteetf/latest/features#zlib-rs):
 
 ```toml
-fasteetf = "0.2"  # pulls in std, alloc, compression, zlib-rs
+fasteetf = "0.3"  # pulls in std, alloc, compression, zlib-rs
 ```
 
 ## Installation
@@ -50,24 +50,27 @@ Add `fasteetf` to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-fasteetf = "0.2"
+fasteetf = "0.3"
 ```
 
 ### Common Recipes
 
 **Bare-metal / kernel / WASM, no compression, no [`alloc`](https://doc.rust-lang.org/alloc/):**
+
 ```toml
-fasteetf = { version = "0.2", default-features = false }
+fasteetf = { version = "0.3", default-features = false }
 ```
 
 **Embedded with std but no compression:**
+
 ```toml
-fasteetf = { version = "0.2", default-features = false, features = ["std"] }
+fasteetf = { version = "0.3", default-features = false, features = ["std"] }
 ```
 
 **Server-side with a different zlib backend:**
+
 ```toml
-fasteetf = { version = "0.2", default-features = false, features = ["std", "compression", "miniz_oxide", "serde"] }
+fasteetf = { version = "0.3", default-features = false, features = ["std", "compression", "miniz_oxide", "serde"] }
 ```
 
 ## Usage

@@ -312,7 +312,7 @@ dependencies = [
 
 [[package]]
 name = "fasteetf"
-version = "0.3.0"
+version = "0.3.1"
 dependencies = [
  "bumpalo",
  "cloudflare-zlib-sys",

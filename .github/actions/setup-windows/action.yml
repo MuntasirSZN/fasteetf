@@ -1,4 +1,3 @@
-
 name: Setup Windows
 description: >-
   Enable Git long paths. With the `asan` input set to `true`, also add the
@@ -114,4 +113,3 @@ runs:
         Write-Host "MSVC linker: $linker"
         Write-Host "ASan runtime: $asanDll"
         Write-Host "Verified export: __sanitizer_weak_hook_memcmp"
-

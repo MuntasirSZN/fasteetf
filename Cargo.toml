@@ -1,12 +1,18 @@
 [package]
 name = "fasteetf"
-version = "0.3.0"
+version = "0.3.1"
 edition = "2024"
 rust-version = "1.89"
 license = "LGPL-3.0-or-later"
 keywords = ["erlang", "eetf", "parser", "serializer", "deserializer"]
 repository = "https://github.com/MuntasirSZN/fasteetf"
-categories = ["embedded", "encoding", "no-std", "no-std::no-alloc", "parser-implementations"]
+categories = [
+  "embedded",
+  "encoding",
+  "no-std",
+  "no-std::no-alloc",
+  "parser-implementations",
+]
 description = "A extremely fast, rust-based, no-std EETF (Erlang External Term Format) parser/encoder/(de)serializer"
 include = ["/src", "LICENSE", "/examples", "/benches"]
 
@@ -41,13 +47,8 @@ cloudflare-zlib = ["dep:cloudflare-zlib-sys"]
 bumpalo = { version = "3.20.3", default-features = false }
 serde_core = { version = "1", default-features = false, optional = true }
 thiserror = { version = "2", default-features = false }
-zlib-rs = { version = "0.6.3", default-features = false, features = [
-  "vpclmulqdq",
-  "avx512",
-], optional = true }
-miniz_oxide = { version = "0.9.1", default-features = false, optional = true, features = [
-  "simd",
-] }
+zlib-rs = { version = "0.6.3", default-features = false, features = ["vpclmulqdq", "avx512"], optional = true }
+miniz_oxide = { version = "0.9.1", default-features = false, optional = true, features = ["simd"] }
 libz-sys = { version = "1.1.20", default-features = false, features = ["libc"], optional = true }
 libz-ng-sys = { version = "1.1.16", default-features = false, optional = true }
 cloudflare-zlib-sys = { version = "0.3.6", optional = true }
